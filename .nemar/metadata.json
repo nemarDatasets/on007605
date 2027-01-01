@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EPOC",
-  "description": "EPOC is a 128-channel EEG dataset investigating neurophysiological correlates of Post-COVID-19 in 98 adults recruited from the COVIDOM/NAPKON-POP cohort in Schleswig-Holstein. Participants, grouped by presence or absence of self-reported cognitive symptoms, completed a battery of four computerized cognitive tasks including a psychomotor vigilance task (PVT) and an n-back task, plus a resting-state recording. A cognitive screening (MoCA) and questionnaires on fatigue (FACIT-Fatigue), anxiety and depression (HADS) and sleep quality (PSQI) accompany the EEG data. EEG recordings are missing for 3 participants (for example because of time or health constraints, or corrupted files).",
-  "methods_description": "EEG was recorded with a 128-channel equidistant actiCHamp Plus system (Brain Products, Easycap cap) at 1000 Hz, nose reference, two EOG electrodes, impedances below 20 kΩ. Each participant had a single visit that included the Trail Making Test, EEG preparation, four computerized cognitive tasks and resting state, followed by FACIT-Fatigue, HADS and PSQI questionnaires.",
+  "description": "EPOC is a 128-channel EEG dataset investigating neurophysiological correlates of Post-COVID-19 in 98 adults recruited from the COVIDOM/NAPKON-POP cohort in Schleswig-Holstein. Participants, grouped by presence or absence of self-reported cognitive symptoms, performed a battery of four computerized cognitive tasks (including a psychomotor vigilance task and an n-back task) and a resting-state recording. Questionnaires on fatigue (FACIT-Fatigue), anxiety and depression (HADS) and sleep quality (PSQI) accompany the recordings.",
+  "methods_description": "EEG was recorded with a 128-channel equidistant Easycap cap and an actiCHamp Plus amplifier at 1000 Hz, with impedances below 20 kΩ, a nose reference and two EOG electrodes. Each single-visit session included the Trail Making Test, four computerized cognitive tasks and resting state. Afterwards participants completed the FACIT-Fatigue, HADS and PSQI questionnaires.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -15,31 +15,48 @@
   },
   "keywords": [
     {
-      "term": "EEG"
-    },
-    {
-      "term": "Post-COVID-19"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Post-Acute COVID-19 Syndrome",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000094024"
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "COVID-19",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "Fatigue",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005221"
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "psychomotor vigilance task"
+      "term": "Cognitive Dysfunction",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "Cognition",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
+      "term": "Anxiety",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "resting state"
+      "term": "Depression",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Psychomotor vigilance task"
+    },
+    {
+      "term": "Cognitive symptoms"
+    },
+    {
+      "term": "Resting state"
+    },
+    {
+      "term": "Long COVID"
     }
   ],
   "related_identifiers": [
