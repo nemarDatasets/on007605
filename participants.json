@@ -33,14 +33,6 @@
 			"no":"no"
 		}
 	},
-	"tmt_a_time":{
-		"Description":"time needed to finish TMT A",
-		"Unit":"seconds"
-	},
-	"tmt_b_time":{
-		"Description":"time needed to finish TMT B",
-		"Unit":"seconds"
-	},
 	"facit_f_FS":{
 		"Description":"sum of points in the fatigue subscale of the FACIT-F questionnaire"
 	},
@@ -56,9 +48,6 @@
 	"pvt_reaction_time":{
 		"Description":"average time between stimulus Onset and button press in the psychomotor vigilance test",
 		"Unit":"seconds"
-	},
-	"nback_miss_1":{
-		"Description":"number of times that the participant did not react to a target before the next stimulus started in the 1-back task"
 	},
 	"moca":{
 		"Description":"MoCA total score"

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EPOC",
-  "description": "EEG dataset investigating neurophysiological correlates of Post-COVID-19 condition in adults recruited from the COVIDOM/NAPKON-POP cohort in Schleswig-Holstein. Participants (N = 98) with prior PCR-confirmed SARS-CoV-2 infection completed a battery of computerized cognitive tasks, including a psychomotor vigilance task, and a resting-state recording. Questionnaires on fatigue, anxiety, depression and sleep quality are included, and participants are grouped by presence or absence of self-reported cognitive symptoms. EEG recordings are missing for 3 participants (missing or corrupted files, or incomplete sessions).",
-  "methods_description": "Single-visit laboratory study. Participants completed the Trail Making Test, then EEG was recorded with a 128-channel equidistant actiCHamp Plus system (Brain Products, Easycap cap) at 1000 Hz, with a nose reference, two EOG electrodes and impedances below 20 kΩ. They then performed four computerized cognitive tasks and a resting-state measurement, followed by questionnaires (FACIT-Fatigue, HADS, PSQI).",
+  "description": "EPOC is a 128-channel EEG dataset investigating neurophysiological correlates of Post-COVID-19 in 98 adults recruited from the COVIDOM/NAPKON-POP cohort in Schleswig-Holstein. Participants, grouped by presence or absence of self-reported cognitive symptoms, completed a battery of four computerized cognitive tasks including a psychomotor vigilance task (PVT) and an n-back task, plus a resting-state recording. A cognitive screening (MoCA) and questionnaires on fatigue (FACIT-Fatigue), anxiety and depression (HADS) and sleep quality (PSQI) accompany the EEG data. EEG recordings are missing for 3 participants (for example because of time or health constraints, or corrupted files).",
+  "methods_description": "EEG was recorded with a 128-channel equidistant actiCHamp Plus system (Brain Products, Easycap cap) at 1000 Hz, nose reference, two EOG electrodes, impedances below 20 kΩ. Each participant had a single visit that included the Trail Making Test, EEG preparation, four computerized cognitive tasks and resting state, followed by FACIT-Fatigue, HADS and PSQI questionnaires.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -15,9 +15,10 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
+    },
+    {
+      "term": "Post-COVID-19"
     },
     {
       "term": "Post-Acute COVID-19 Syndrome",
@@ -33,22 +34,12 @@
       "term": "psychomotor vigilance task"
     },
     {
-      "term": "cognitive symptoms"
+      "term": "Cognition",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
     },
     {
       "term": "resting state"
-    },
-    {
-      "term": "COVIDOM"
-    },
-    {
-      "term": "NAPKON"
-    },
-    {
-      "term": "sleep quality"
-    },
-    {
-      "term": "anxiety and depression"
     }
   ],
   "related_identifiers": [
@@ -68,7 +59,7 @@
       "relation_type": "IsVersionOf"
     },
     {
-      "identifier": "10.18112/openneuro.ds007605.v1.0.0",
+      "identifier": "10.18112/openneuro.ds007605.v1.0.2",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     }
@@ -98,5 +89,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "39bd6ed44e7485728191564ae729511e38692f7bc73bda553b8d7208087e8380"
+  "source_hash": "5aa05913e769ef4a6d509fa3d6f908922e30319b912ecf9e1db2cbd664f0c1ec"
 }
